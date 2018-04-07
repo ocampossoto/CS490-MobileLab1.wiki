@@ -37,6 +37,8 @@ Here is a picture of the Twitter Sign In:
 Here is a picture of the Facebook Sign In:
 ![](https://github.com/ocampossoto/CS490-MobileLab1/blob/master/Pictures/Facebook_Sign_In.jpg)
 
+***
+
 For the forgot password part I decided to just create a reset password request that just lets the user know that an email has been sent to reset their password. Here is a picture of the forgot password page and the result after hitting the button. 
 ![](https://github.com/ocampossoto/CS490-MobileLab1/blob/master/Pictures/Forgot_Password_Page.jpg)
 ![](https://github.com/ocampossoto/CS490-MobileLab1/blob/master/Pictures/Forgot_Password_Result.jpg)
