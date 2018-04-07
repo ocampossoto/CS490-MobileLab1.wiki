@@ -26,6 +26,8 @@ For the first part I went ahead and created a welcome page to greet the user. Us
 For the second part I used a relative layout that would use hold two text edits. One for the users email and another for their passwords. Along with two buttons a sign in button and a forgot password button. When adding the social login I had difficulties aligning the Google, Twitter, and Facebook login buttons. To solve this I decided to add a constraint layout with those items. To implement the google login I used the instructions given by [Google Sign In for Android](https://developers.google.com/identity/sign-in/android/sign-in). For Twitter login I used the instructions given by [Twitter-kit-Android](https://github.com/twitter/twitter-kit-android/wiki/Getting-Started). Finally, for Facebook I used the instructions given by [Facebook](https://developers.facebook.com/docs/facebook-login/android) and lesson 1 for the class. Here is a picture of the Sign In page: 
 ![](https://github.com/ocampossoto/CS490-MobileLab1/blob/master/Pictures/Sign_In_Page.jpg) 
 
+
+***
 Here is a picture of the Google Sign In: 
 ![](https://github.com/ocampossoto/CS490-MobileLab1/blob/master/Pictures/Google_Login.jpg)
 
